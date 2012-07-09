@@ -1,0 +1,23 @@
+Explain in a brief paragraph what problem this module solves. Be sure to include a good description of the use-cases where this module would be useful, and what value it offers to those who use it.
+
+## Proposed Features
+
+Provide a list of features that you think should be included in the module's initial release. Also explain what parts of the module should be extensible via third-party modules.
+
+## Expected Dependencies
+
+### Hard Dependencies
+
+List any modules that you expect to be a hard dependency of the proposed module.
+
+### Soft Dependencies
+
+List any modules that you expect to be a soft dependency of the proposed module, and what functionality fulfilling the soft dependency would expose.
+
+## Existing / Similar Modules
+
+List any existing modules which have similar or related functionality to the proposed module. If possible, talk with the authors of the existing modules and see if you can get them to support unifying efforts under a single ZF-Commons module, should this RFC be accepted. If you have such support from other module authors, explain that here.
+
+## Example(s)
+
+If possible, provide code samples which illustrate end-user usage of the proposed module.
