@@ -1,3 +1,5 @@
+### RFC Status: Work-in-Progress
+
 ZfcMail would be a module for handling all of the common activities surrounding sending e-mail from applications. This would mainly include email templates and transport adapters. This functionality would be useful for everything from password reset emails for [ZfcUser](https://github.com/ZF-Commons/ZfcUser) to simple notifications, full blown mailing lists, and sending newsletters.
 
 ## Proposed Features
