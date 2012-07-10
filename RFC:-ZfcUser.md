@@ -47,6 +47,7 @@ None.
 <!-- List any existing modules which have similar or related functionality to the proposed module. If possible, talk with the authors of the existing modules and see if you can get them to support unifying efforts under a single ZF-Commons module, should this RFC be accepted. If you have such support from other module authors, explain that here. -->
 
 * [KapitchiIdentity](https://github.com/kapitchi/KapitchiIdentity)
+* [MistUser](https://github.com/mistmodules/MistUser)
 * [danielhunt/zf2-Auth-module](https://github.com/danielhunt/zf2-Auth-module)
 * [superdweebie/authModule](https://github.com/superdweebie/authModule)
 
