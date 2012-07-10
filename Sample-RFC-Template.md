@@ -24,8 +24,9 @@ If possible, provide code samples which illustrate end-user usage of the propose
 
 ## Votes
 
-* [Evan Coury](https://github.com/EvanDotPro) - No Vote
+* [Rob Allen](https://github.com/akrabat) - No Vote
 * [Ryan Mauger](https://github.com/Bittarman) - No Vote
 * [Ben Scholzen](https://github.com/DASPRiD) - No Vote
-* [Rob Allen](https://github.com/Thinkscape) - No Vote
+* [Evan Coury](https://github.com/EvanDotPro) - No Vote
 * [Kyle Spraggs](https://github.com/SpiffyJr) - No Vote
+* [Artur Bodera](https://github.com/Thinkscape) - No Vote
