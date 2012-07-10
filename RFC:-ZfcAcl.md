@@ -81,14 +81,4 @@ TBD.
 
 ## Comments
 
-_Edit this wiki page to add a comment_
-
-<!-- 
-
-> [EvanDotPro](https://github.com/EvanDotPro) - _July 10th, 2012_<br/>
-> Leave comments by editing this page and following the format given here.
-
->> [EvanDotPro](https://github.com/EvanDotPro) - _July 10th, 2012_<br/>
->> Replies should be nested below the comment you're replying to, with an additional nesting level.
-
--->
+[Click here](https://github.com/ZF-Commons/RFC/issues/1) to view comments and discussion for this RFC.
