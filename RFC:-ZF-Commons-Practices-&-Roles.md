@@ -31,6 +31,15 @@ Once a module reaches its first tagged release, the following rules shall apply:
 
 As ZF2 approaches a stable release and we should begin adding unit tests for all ZF-Commons modules. We should strive for a very high level of code coverage, and require unit tests as new code is added.
 
+## Votes - Voting has not yet begun
+
+* [Rob Allen](https://github.com/akrabat) - No Vote
+* [Ryan Mauger](https://github.com/Bittarman) - No Vote
+* [Ben Scholzen](https://github.com/DASPRiD) - No Vote
+* [Evan Coury](https://github.com/EvanDotPro) - No Vote
+* [Kyle Spraggs](https://github.com/SpiffyJr) - No Vote
+* [Artur Bodera](https://github.com/Thinkscape) - No Vote
+
 ## Comments
 
 _Edit this wiki page to add a comment_
