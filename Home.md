@@ -15,7 +15,7 @@ To create a proposal for a new ZF-Commons module, copy and paste the [Sampe RFC 
 
 ## Accepted RFCs
 
-None.
+* **[RFC: ZfcUser](https://github.com/ZF-Commons/RFC/wiki/RFC:-ZfcUser)** - The purpose of ZfcUser is to provide a flexible foundation for the common practice of user authentication / identification and registration.
 
 The following modules were accepted via unanimous vote prior to the requirement for a formal RFC: ZfcUser, ZfcUserDoctrineORM, ZfcUserDoctrineMongoODM, ZfcAcl, ZfcBase, ZfcTwig, ZfcFacebook, ZfcBlog.
 
