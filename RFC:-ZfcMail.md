@@ -66,17 +66,4 @@ TBD.
 
 ## Comments
 
-_Edit this wiki page to add a comment_
-
-<!-- 
-
-> [EvanDotPro](https://github.com/EvanDotPro) - _July 10th, 2012_<br/>
-> Leave comments by editing this page and following the format given here.
-
->> [EvanDotPro](https://github.com/EvanDotPro) - _July 10th, 2012_<br/>
->> Replies should be nested below the comment you're replying to, with an additional nesting level.
-
--->
-
-> [EvanDotPro](https://github.com/EvanDotPro) - _July 10th, 2012_<br/>
-> It's possible this could be split up into two modules -- one for additional mail adapters and one for an email template system, as both modules would be useful on their own without the other.
+[Click here](https://github.com/ZF-Commons/RFC/issues/2) to view comments and discussion for this RFC.
