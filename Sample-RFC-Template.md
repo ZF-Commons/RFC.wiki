@@ -53,9 +53,9 @@ _Edit this wiki page to add a comment_
 <!-- 
 
 > [EvanDotPro](https://github.com/EvanDotPro) - _July 10th, 2012_<br/>
-> Leave comments by editing this page and following the format given on this page.
+> Leave comments by editing this page and following the format given here.
 
 >> [EvanDotPro](https://github.com/EvanDotPro) - _July 10th, 2012_<br/>
->> Replies should be nested below the comment you're replying to.
+>> Replies should be nested below the comment you're replying to, with an additional nesting level.
 
 -->
