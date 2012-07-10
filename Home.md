@@ -1,0 +1,22 @@
+# ZF-Commons RFC Wiki
+
+This is a public wiki for proposals related to the ZF-Commons organization.
+
+To create a proposal for a new ZF-Commons module, copy and paste the [Sampe RFC Template](https://github.com/ZF-Commons/RFC/wiki/Sample-RFC-Template/_edit) into a [new page](https://github.com/ZF-Commons/RFC/wiki/_new).
+
+
+## Pending RFCs
+
+* **[RFC: ZfcMail](https://github.com/ZF-Commons/RFC/wiki/RFC:-ZfcMail)** - ZfcMail would be a module for handling all of the common activities surrounding sending e-mail from applications. This would mainly include email templates and transport adapters.
+
+* **[RFC: ZF-Commons Practices & Roles](https://github.com/ZF-Commons/RFC/wiki/RFC:-ZF-Commons-Practices-&-Roles)** - This RFC is a proposed outline of how the ZF-Commons organization should operate.
+
+## Accepted RFCs
+
+None.
+
+The following modules were accepted via unanimous vote prior to the requirement for a formal RFC: ZfcUser, ZfcUserDoctrineORM, ZfcUserDoctrineMongoODM, ZfcAcl, ZfcBase, ZfcTwig, ZfcFacebook, ZfcBlog.
+
+## Declined
+
+None.
