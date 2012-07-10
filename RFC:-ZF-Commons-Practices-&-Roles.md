@@ -29,7 +29,7 @@ Once a module reaches its first tagged release, the following rules shall apply:
 
 ## Unit Testing
 
-As ZF2 approaches a stable release and we should begin adding unit tests for all ZF-Commons modules. We should strive for a very high level of code coverage, and require unit tests as new code is added.
+As ZF2 approaches a stable release, we should begin adding unit tests for all ZF-Commons modules. We should strive for a very high level of code coverage, and require unit tests as new code is added.
 
 ## Votes - Voting has not yet begun
 
