@@ -1,4 +1,18 @@
+### RFC Status: Work-in-Progress
+
+<!--
+RFC Statuses:
+* Work-in-Progress - RFC is still being worked on by the RFC Author
+* Open for Comments
+* Voting
+* Accepted
+* Declined
+-->
+
+RFC Author(s): [Your Name](https://github.com/YourGithubProfile)
+
 ## Abstract
+
 <!-- In the abstract, explain in a brief paragraph what problem(s) this module solves. Be sure to include a good description of the use-cases where this module would be useful, and what value it offers to those who use it. -->
 
 ## Proposed Features
@@ -35,6 +49,7 @@
 ## Comments
 
 _Edit this wiki page to add a comment_
+
 <!-- 
 
 > [EvanDotPro](https://github.com/EvanDotPro) - _July 10th, 2012_<br/>
@@ -42,11 +57,5 @@ _Edit this wiki page to add a comment_
 
 >> [EvanDotPro](https://github.com/EvanDotPro) - _July 10th, 2012_<br/>
 >> Replies should be nested below the comment you're replying to.
-
-> [EvanDotPro](https://github.com/EvanDotPro) - _July 10th, 2012_<br/>
-> Leave comments by editing this page and following the format given on this page.
-
-> [EvanDotPro](https://github.com/EvanDotPro) - _July 10th, 2012_<br/>
-> Leave comments by editing this page and following the format given on this page.
 
 -->
