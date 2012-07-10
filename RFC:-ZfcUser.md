@@ -25,7 +25,7 @@ The purpose of ZfcUser is to provide a flexible foundation for the common practi
 * "Just works" out of the box, provide basic user registration and authentication. [complete]
 * Implement best practices such as [bcrypt password hashing](http://www.syndicatetheory.com/labs/securely-storing-passwords-in-php), [PRG](http://en.wikipedia.org/wiki/Post/Redirect/Get), etc. [complete]
 * Powerful, event-driven Zend\Authentication adapter which allows for attaching multiple adapters which can persist their own state. This allows for nearly unlimited extensibility by authentication adapters and supports work-flows such as two-factor authentication, oauth, and much more. [complete]
-* Nearly every aspect of the module should be customizable and/or able to be overridden. [cpmplete]
+* Nearly every aspect of the module should be customizable and/or able to be overridden. [complete]
 * Should allow for additional modules to provide persistence adapter (doctrine, mongodb, etc). [complete]
 
 ## Expected Dependencies
