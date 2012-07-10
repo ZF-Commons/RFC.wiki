@@ -15,11 +15,17 @@ The criteria for new voting members is as follows:
 
 All voting members have full access to the ZF-Commons organization, including the permission to modify commit access rules and commit access to all ZF-Commons repositories.
 
+** Please note: ** You _do not_ have to be a voting member or module maintainer to contribute to ZF-Commons modules. We gladly accept pull requests from anyone!
+
 ## Module Maintainers
 
 To help distribute the responsibility placed on the voting members, additional maintainers for each module may be appointed and granted commit access. These maintainers, as well as voting members, must still abide by the commit practices outlined below.
 
-## Commit Practices
+** Please note: ** You _do not_ have to be a voting member or module maintainer to contribute to ZF-Commons modules. We welcome pull requests from anyone!
+
+## Commit Practices & Contributions
+
+All ZF-Commons modules are released under the 3-clause BSD license, unless otherwise stated. Contributions in the form of pull requests, feedback, and ideas are welcome from anyone.
 
 Once a module reaches its first tagged release, the following rules shall apply:
 
