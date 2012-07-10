@@ -5,7 +5,7 @@
 
 ## Voting Members
 
-Due to the requirement for a 50% vote for new modules, the total number of voting members should be kept reasonably low to prevent an unnecessary burden or delay while trying to collect votes on new RFCs. As of the time of writing his, ZF-Commons has 6 voting members: [Rob Allen](https://github.com/akrabat), [Ryan Mauger](https://github.com/Bittarman), [Ben Scholzen](https://github.com/DASPRiD), [Evan Coury](https://github.com/EvanDotPro), [Kyle Spraggs](https://github.com/SpiffyJr), and [Artur Bodera](https://github.com/Thinkscape).
+Due to the requirement for a 50% vote for new modules, the total number of voting members should be kept reasonably low to prevent an unnecessary burden or delay while trying to collect votes on new RFCs. As of the time of writing this, ZF-Commons has 6 voting members: [Rob Allen](https://github.com/akrabat), [Ryan Mauger](https://github.com/Bittarman), [Ben Scholzen](https://github.com/DASPRiD), [Evan Coury](https://github.com/EvanDotPro), [Kyle Spraggs](https://github.com/SpiffyJr), and [Artur Bodera](https://github.com/Thinkscape).
 
 The criteria for new voting members is as follows:
 
