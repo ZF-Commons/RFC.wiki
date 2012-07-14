@@ -21,6 +21,7 @@ Several developers attempting to use [ZfcAcl](https://github.com/ZF-Commons/ZfcA
 * Does not work with ZfcUser out of the box.
 * Difficult to extend and customize.
 * No adherence to coding standards.
+* Depends on `Zend\Acl` which has a design that favors small containers (sub 1000 objects) - for larger ACL the performance will be unacceptable for a web app.
 
 Please note that these are not my (Evan) words or observations. I have not had a chance to dig very deep into the ZfcAcl code committed by [matuszemi](https://github.com/matuszemi) yet.
 
