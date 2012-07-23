@@ -83,3 +83,5 @@ TBD.
 ## Comments
 
 [Click here](https://github.com/ZF-Commons/RFC/issues/1) to view comments and discussion for this RFC.
+
+See also: [zf-contributors mailing list thread on Zend\Acl](http://zend-framework-community.634137.n4.nabble.com/Remove-Zend-Acl-from-2-0-update-and-then-add-to-2-1-td4655868.html)
