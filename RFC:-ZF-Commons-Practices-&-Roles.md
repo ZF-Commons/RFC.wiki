@@ -42,6 +42,16 @@ Once a module reaches its first tagged release, the following rules shall apply:
 
 As ZF2 approaches a stable release, we should begin adding unit tests for all ZF-Commons modules. We should strive for a very high level of code coverage, and require unit tests as new code is added.
 
+## Security
+
+ZF-Commons takes the security of its modules very seriously and follows the Zend Framework security policy.
+
+If we verify a reported security vulnerability, our policy is:
+
+* We will immediately patch master and any maintained release branches.
+* After patching, we will immediatel issue a new security fix release for each patched branch.
+* A security advisory will be released on [TBD] as well as recommendations for end-users to protect themselves. Security advisories will be listed at [TBD] and also announced via [TBD].
+
 ## Votes - Voting has not yet begun
 
 * [Rob Allen](https://github.com/akrabat) - No Vote
