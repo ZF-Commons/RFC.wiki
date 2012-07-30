@@ -45,7 +45,7 @@ A note from Evan: We should analyze the features and differences and see if we c
 
 ## Votes
 
-ZfcUser has already been accepted into ZF-Commons.
+ZfcTwig has already been accepted into ZF-Commons.
 
 ## Comments
 
