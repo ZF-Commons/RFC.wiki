@@ -19,7 +19,7 @@ Zend Framework 2 Module that provides a Twig rendering strategy.
 
 * **MUST** be easy to install and get Twig working.
 * **MUST** work with ZF2 view helpers (shipped and user-defined) without additional steps required by users.
-* **SHOULD** work seamlessly with the PHP and other renderers. (Using this module should not make it impossible to use modules utilizing .phtml)
+* **MUST** work seamlessly with the PHP and other renderers. (Using this module **SHALL NOT** make it impossible to use modules utilizing .phtml)
 
 ## Expected Dependencies
 
