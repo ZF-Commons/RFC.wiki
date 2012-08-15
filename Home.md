@@ -13,6 +13,9 @@ To create a proposal for a new ZF-Commons module, copy and paste the [Sampe RFC 
 
 * **[RFC: ZF-Commons Practices & Roles](https://github.com/ZF-Commons/RFC/wiki/RFC:-ZF-Commons-Practices-&-Roles)** - This RFC is a proposed outline of how the ZF-Commons organization should operate.
 
+
+* **[RFC: ZfcLocale](https://github.com/ZF-Commons/RFC/wiki/RFC:-ZfcLocale)** - This RFC describes the ZfcLocale module which assists with locale selection.
+
 ## Accepted RFCs
 
 * **[RFC: ZfcUser](https://github.com/ZF-Commons/RFC/wiki/RFC:-ZfcUser)** - The purpose of ZfcUser is to provide a flexible foundation for the common practice of user authentication / identification and registration.
