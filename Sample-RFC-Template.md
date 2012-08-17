@@ -45,6 +45,7 @@ RFC Author(s): [Your Name](https://github.com/YourGithubProfile)
 * [Evan Coury](https://github.com/EvanDotPro) - No Vote
 * [Kyle Spraggs](https://github.com/SpiffyJr) - No Vote
 * [Artur Bodera](https://github.com/Thinkscape) - No Vote
+* [Matthew Weier O'Phinney](https://github.com/weierophinney) - No Vote
 
 ## Comments
 
