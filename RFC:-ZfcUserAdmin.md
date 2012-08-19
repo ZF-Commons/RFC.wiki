@@ -30,6 +30,8 @@ This module should help with the administration of users.
 
 ### Soft Dependencies
 
+None
+
 ## Existing / Similar Modules
 
 None that i know of.
@@ -37,6 +39,7 @@ None that i know of.
 ## Example(s)
 
 <!-- If possible, provide code samples which illustrate end-user usage of the proposed module. -->
+TBD
 
 ## Votes
 
