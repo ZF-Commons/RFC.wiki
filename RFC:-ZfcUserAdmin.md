@@ -30,9 +30,6 @@ This module should help with the administration of users.
 
 ### Soft Dependencies
 
-* ZfcUserAdminDoctrineORM
-* ZfcUserAdminDoctrineMongoDB
-
 ## Existing / Similar Modules
 
 None that i know of.
