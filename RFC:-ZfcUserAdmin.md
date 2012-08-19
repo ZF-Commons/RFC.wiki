@@ -53,9 +53,4 @@ None that i know of.
 
 ## Comments
 
-<!-- 
-1. Create an issue for this RFC: https://github.com/ZF-Commons/RFC/issues/new - The title of the issue should match the title of the RFC.
-2. Fill in the issue number in the link below (replace the # with the issue number)
--->
-
-[Click here](https://github.com/ZF-Commons/RFC/issues/#) to view comments and discussion for this RFC.
+[Click here](https://github.com/ZF-Commons/RFC/issues/4) to view comments and discussion for this RFC.
