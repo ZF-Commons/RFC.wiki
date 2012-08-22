@@ -13,7 +13,7 @@ To create a proposal for a new ZF-Commons module, copy and paste the [Sampe RFC 
 
 * **[RFC: ZF-Commons Practices & Roles](https://github.com/ZF-Commons/RFC/wiki/RFC:-ZF-Commons-Practices-&-Roles)** - This RFC is a proposed outline of how the ZF-Commons organization should operate.
 
-* **[RFC: ZfcUserAdmin](https://github.com/ZF-Commons/RFC/wiki/RFC:-ZfcUserAdmin)** - This is a proposal for a administration module for ZfcUser
+* **[RFC: ZfcUserAdmin](https://github.com/ZF-Commons/RFC/wiki/RFC:-ZfcUserAdmin)** - This is a proposal for an administration module for ZfcUser
 
 * **[RFC: ZfcLocale](https://github.com/ZF-Commons/RFC/wiki/RFC:-ZfcLocale)** - This RFC describes the ZfcLocale module which assists with locale selection.
 
