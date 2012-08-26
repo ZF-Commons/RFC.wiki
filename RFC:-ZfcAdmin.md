@@ -1,4 +1,4 @@
-### RFC Status: Work-in-Progress
+### RFC Status: Open for Comments
 
 <!--
 RFC Statuses:
