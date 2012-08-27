@@ -6,6 +6,7 @@ To create a proposal for a new ZF-Commons module, copy and paste the [Sampe RFC 
 
 
 ## Pending RFCs
+* **[RFC: ZfcAdmin](https://github.com/ZF-Commons/RFC/wiki/RFC:-ZfcAdmin)** - ZfcAdmin would be a module for a basic admin interface. Modules can hook into ZfcAdmin to provide interfaces to manage those modules.
 
 * **[RFC: ZfcMail](https://github.com/ZF-Commons/RFC/wiki/RFC:-ZfcMail)** - ZfcMail would be a module for handling all of the common activities surrounding sending e-mail from applications. This would mainly include email templates and transport adapters.
 
