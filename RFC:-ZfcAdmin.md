@@ -116,3 +116,5 @@ Use case #4 -- Set default admin "homepage" or "dashboard"
 ## Comments
 
 [Click here](https://github.com/ZF-Commons/RFC/issues/5) to view comments and discussion for this RFC.
+
+A prototype of ZfcAdmin is currently located at [juriansluiman/ZfcAdmin](https://github.com/juriansluiman/ZfcAdmin)
