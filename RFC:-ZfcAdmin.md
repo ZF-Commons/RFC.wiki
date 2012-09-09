@@ -1,13 +1,4 @@
-### RFC Status: Open for Comments
-
-<!--
-RFC Statuses:
-* Work-in-Progress - RFC is still being worked on by the RFC Author
-* Open for Comments
-* Voting
-* Accepted
-* Declined
--->
+### RFC Status: Voting
 
 RFC Author(s): [Jurian Sluiman](https://github.com/juriansluiman)
 
@@ -34,7 +25,7 @@ Main features of ZfcAdmin will be:
 
 ## Expected Dependencies
 
-No hard or soft dependencies are required for ZfcAdmin
+No hard  dependencies are required for ZfcAdmin. The module does leverage `Zend\Permission\Acl` with the [BjyAuthorize](https://github.com/bjyoungblood/BjyAuthorize) module. When BjyAuthorize is installed and enabled, the `/admin` is protected for guests. For example [ZfcUserAdmin](https://github.com/ZF-Commons/RFC/wiki/RFC:-ZfcUserAdmin) can supply forms and logic to add roles to users to let them access ZfcAdmin.
 
 ## Existing / Similar Modules
 
@@ -49,7 +40,7 @@ Use case #1 -- Create child route of admin
 ```php
 'router' => array(
   'routes' => array(
-    'admin' => array(
+    'zfcadmin' => array(
       'child_routes' => array(
         'zfcuser' => array(
           'type' => 'literal',
@@ -70,10 +61,10 @@ Use case #1 -- Create child route of admin
 Use case #2 -- Create page in admin navigation
 ```php
 'navigation' => array(
-  'admin' => array(
+  'zfcadmin' => array(
     array(
       'label' => 'User management',
-      'route' => 'admin/zfc-user'
+      'route' => 'zfcadmin/zfcuser'
     ),
   ),
 ),
@@ -91,7 +82,7 @@ Use case #4 -- Set default admin "homepage" or "dashboard"
 ```php
 'router' => array(
   'routes' => array(
-    'admin' => array(
+    'zfcadmin' => array(
       'options' => array(
         'defaults' => array(
           'controller' => 'MyPersonalAdmin\Controller\AdminController',
@@ -117,4 +108,4 @@ Use case #4 -- Set default admin "homepage" or "dashboard"
 
 [Click here](https://github.com/ZF-Commons/RFC/issues/5) to view comments and discussion for this RFC.
 
-A prototype of ZfcAdmin is currently located at [juriansluiman/ZfcAdmin](https://github.com/juriansluiman/ZfcAdmin)
+A prototype of ZfcAdmin is currently located at [juriansluiman/ZfcAdmin](https://github.com/juriansluiman/ZfcAdmin). In the prototype, everything is implemented, except for the BjyAuthorize configuration. A PR is pending to implement this last part.
