@@ -99,7 +99,7 @@ Use case #4 -- Set default admin "homepage" or "dashboard"
 * [Rob Allen](https://github.com/akrabat) - No Vote
 * [Ryan Mauger](https://github.com/Bittarman) - No Vote
 * [Ben Scholzen](https://github.com/DASPRiD) - No Vote
-* [Evan Coury](https://github.com/EvanDotPro) - No Vote
+* [Evan Coury](https://github.com/EvanDotPro) - +1
 * [Kyle Spraggs](https://github.com/SpiffyJr) - No Vote
 * [Artur Bodera](https://github.com/Thinkscape) - No Vote
 * [Matthew Weier O'Phinney](https://github.com/weierophinney) - No Vote
