@@ -1,7 +1,7 @@
 ## New Module Proposal Process
 
 * An RFC must be submitted and be subject to public review for at least 2 weeks.
-* The RFC must receive "yes" votes from at least half of the voting members.
+* The RFC must receive "yes" votes from at least 50% + 1 of the voting members.
 
 ## Common Design Goals for ZF-Commons Modules
 
@@ -10,7 +10,7 @@
 
 ## Voting Members
 
-Due to the requirement for a 50% vote for new modules, the total number of voting members should be kept reasonably low to prevent an unnecessary burden or delay while trying to collect votes on new RFCs. As of the time of writing this, ZF-Commons has 7 voting members: [Rob Allen](https://github.com/akrabat), [Ryan Mauger](https://github.com/Bittarman), [Ben Scholzen](https://github.com/DASPRiD), [Evan Coury](https://github.com/EvanDotPro), [Kyle Spraggs](https://github.com/SpiffyJr), [Artur Bodera](https://github.com/Thinkscape), and [Matthew Weier O'Phinney](https://github.com/weierophinney).
+Due to the requirement for a 50% + 1 vote for new modules, the total number of voting members should be kept reasonably low to prevent an unnecessary burden or delay while trying to collect votes on new RFCs. As of the time of writing this, ZF-Commons has 7 voting members: [Rob Allen](https://github.com/akrabat), [Ryan Mauger](https://github.com/Bittarman), [Ben Scholzen](https://github.com/DASPRiD), [Evan Coury](https://github.com/EvanDotPro), [Kyle Spraggs](https://github.com/SpiffyJr), [Artur Bodera](https://github.com/Thinkscape), and [Matthew Weier O'Phinney](https://github.com/weierophinney).
 
 The criteria for new voting members is as follows:
 
@@ -37,6 +37,7 @@ Once a module reaches its first tagged release, the following rules shall apply:
 * All work should be done on feature / hotfix branches (NOT MASTER!) and pushed to your own fork.
 * When a feature is ready to be merged, submit a pull request.
 * Those with commit access **must not** push their commits directly to the canonical repository or merge their own pull requests.
+* Each pull request should be peer-reviewed by other member in order to keep high code quality and prevent mistakes and ommisions. Once reviewed it is ready to be merged.
 
 ## Unit Testing
 
