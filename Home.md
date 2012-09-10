@@ -12,7 +12,7 @@ To create a proposal for a new ZF-Commons module, copy and paste the [Sampe RFC 
 
 * **[RFC: ZfcAcl](https://github.com/ZF-Commons/RFC/wiki/RFC:-ZfcAcl)** - [Voting] This is a proposal for an audit of the current ZfcAcl module, as well as other existing ZF2 ACL modules, and an evaluation of what we should do with ZfcAcl to help make it a more successful module (refactor, replace with another existing module, etc).
 
-* **[RFC: ZF-Commons Practices & Roles](https://github.com/ZF-Commons/RFC/wiki/RFC:-ZF-Commons-Practices-&-Roles)** - This RFC is a proposed outline of how the ZF-Commons organization should operate.
+* **[RFC: ZF-Commons Practices & Roles](https://github.com/ZF-Commons/RFC/wiki/RFC:-ZF-Commons-Practices-&-Roles)** - [Voting] This RFC is a proposed outline of how the ZF-Commons organization should operate.
 
 * **[RFC: ZfcUserAdmin](https://github.com/ZF-Commons/RFC/wiki/RFC:-ZfcUserAdmin)** - This is a proposal for an administration module for ZfcUser
 
