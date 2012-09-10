@@ -19,9 +19,9 @@ Through the `router` configuration key modules will be able to create child rout
 Various events will be triggered to make sure it is flexible to extend at several points.
 
 Main features of ZfcAdmin will be:
-1. Provide navigation facility to access admin-aware modules
-2. Provide an optional admin layout
-3. Provide a placeholder controller to make `/admin` accessible by default
+ 1. Provide navigation facility to access admin-aware modules
+ 2. Provide an optional admin layout
+ 3. Provide a placeholder controller to make `/admin` accessible by default
 
 ## Expected Dependencies
 
@@ -108,4 +108,4 @@ Use case #4 -- Set default admin "homepage" or "dashboard"
 
 [Click here](https://github.com/ZF-Commons/RFC/issues/5) to view comments and discussion for this RFC.
 
-A prototype of ZfcAdmin is currently located at [juriansluiman/ZfcAdmin](https://github.com/juriansluiman/ZfcAdmin). In the prototype, everything is implemented, except for the BjyAuthorize configuration. A PR is pending to implement this last part.
+A prototype of ZfcAdmin is currently located at [juriansluiman/ZfcAdmin](https://github.com/juriansluiman/ZfcAdmin).
