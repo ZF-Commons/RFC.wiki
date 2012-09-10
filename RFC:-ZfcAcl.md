@@ -80,7 +80,7 @@ Should we replace the current ZfcAcl implementation with BjyAuthorize?
 * [Ben Scholzen](https://github.com/DASPRiD) - No Vote
 * [Evan Coury](https://github.com/EvanDotPro) - +1
 * [Kyle Spraggs](https://github.com/SpiffyJr) - No Vote
-* [Artur Bodera](https://github.com/Thinkscape) - No Vote
+* [Artur Bodera](https://github.com/Thinkscape) - -1. _If someone wants BjyAuthorize, one can easily grab it. Zfc should focus energy on drafting a better security component which would include containers (such as acl), resolvers (such as acl, rbac, hierarchical, flat, dynamic, db-based, backend-based, annotation-based etc.), adapters for everything, interfaces for easily using with (attaching to) any and all 3rd party components_.
 * [Matthew Weier O'Phinney](https://github.com/weierophinney) - No Vote
 
 ## Comments
