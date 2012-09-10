@@ -52,12 +52,12 @@ If we verify a reported security vulnerability, our policy is:
 * After patching, we will immediatel issue a new security fix release for each patched branch.
 * A security advisory will be released on [TBD] as well as recommendations for end-users to protect themselves. Security advisories will be listed at [TBD] and also announced via [TBD].
 
-## Votes - Voting has not yet begun
+## Votes - Voting in progress
 
 * [Rob Allen](https://github.com/akrabat) - No Vote
 * [Ryan Mauger](https://github.com/Bittarman) - No Vote
 * [Ben Scholzen](https://github.com/DASPRiD) - No Vote
-* [Evan Coury](https://github.com/EvanDotPro) - No Vote
+* [Evan Coury](https://github.com/EvanDotPro) - +1
 * [Kyle Spraggs](https://github.com/SpiffyJr) - No Vote
 * [Artur Bodera](https://github.com/Thinkscape) - No Vote
 * [Matthew Weier O'Phinney](https://github.com/weierophinney) - No Vote
