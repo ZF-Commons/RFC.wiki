@@ -59,7 +59,7 @@ If we verify a reported security vulnerability, our policy is:
 * [Ryan Mauger](https://github.com/Bittarman) - No Vote
 * [Ben Scholzen](https://github.com/DASPRiD) - No Vote
 * [Evan Coury](https://github.com/EvanDotPro) - +1
-* [Kyle Spraggs](https://github.com/SpiffyJr) - No Vote
+* [Kyle Spraggs](https://github.com/SpiffyJr) - +1
 * [Artur Bodera](https://github.com/Thinkscape) - No Vote
 * [Matthew Weier O'Phinney](https://github.com/weierophinney) - No Vote
 
