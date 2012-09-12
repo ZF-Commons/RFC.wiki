@@ -96,7 +96,7 @@ Use case #4 -- Set default admin "homepage" or "dashboard"
 
 ## Votes
 
-* [Rob Allen](https://github.com/akrabat) - No Vote
+* [Rob Allen](https://github.com/akrabat) - +1
 * [Ryan Mauger](https://github.com/Bittarman) - No Vote
 * [Ben Scholzen](https://github.com/DASPRiD) - No Vote
 * [Evan Coury](https://github.com/EvanDotPro) - +1
