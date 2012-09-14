@@ -46,6 +46,7 @@ None.
 
 * [juriansluiman/SlmMail](https://github.com/juriansluiman/SlmMail)
 * [Ninjadeer/ThorEmail](https://github.com/Ninjadeer/ThorEmail)
+* [bedeabza/BdzHtmlEmail](https://github.com/bedeabza/BdzHtmlEmail)
 
 I believe both module authors would be in support of unifying under a single ZF-Commons e-mail module.
 
