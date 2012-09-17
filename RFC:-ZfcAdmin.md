@@ -97,7 +97,7 @@ Use case #4 -- Set default admin "homepage" or "dashboard"
 ## Votes
 
 * [Rob Allen](https://github.com/akrabat) - +1
-* [Ryan Mauger](https://github.com/Bittarman) - No Vote
+* [Ryan Mauger](https://github.com/Bittarman) - +1
 * [Ben Scholzen](https://github.com/DASPRiD) - +1
 * [Evan Coury](https://github.com/EvanDotPro) - +1
 * [Kyle Spraggs](https://github.com/SpiffyJr) - +1 with the caveat that a CRUD system is considered for editing entities. 
