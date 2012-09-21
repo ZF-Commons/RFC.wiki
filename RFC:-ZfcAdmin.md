@@ -1,4 +1,4 @@
-### RFC Status: Voting
+### RFC Status: Accepted
 
 RFC Author(s): [Jurian Sluiman](https://github.com/juriansluiman)
 
