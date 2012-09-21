@@ -19,7 +19,7 @@ To create a proposal for a new ZF-Commons module, copy and paste the [Sampe RFC 
 
 ## Accepted RFCs
 
-* **[RFC: ZfcAdmin](https://github.com/ZF-Commons/RFC/wiki/RFC:-ZfcAdmin)** - [Voting] ZfcAdmin would be a module for a basic admin interface. Modules can hook into ZfcAdmin to provide interfaces to manage those modules.
+* **[RFC: ZfcAdmin](https://github.com/ZF-Commons/RFC/wiki/RFC:-ZfcAdmin)** - ZfcAdmin is a module for a basic admin interface. Modules can hook into ZfcAdmin to provide interfaces to manage those modules.
 
 * **[RFC: ZfcUser](https://github.com/ZF-Commons/RFC/wiki/RFC:-ZfcUser)** - The purpose of ZfcUser is to provide a flexible foundation for the common practice of user authentication / identification and registration.
 
