@@ -12,6 +12,7 @@ RFC Statuses:
 RFC Author(s): [Martin Shwalbe](https://github.com/Hounddog)
 
 ## Abstract
+ZfcCrud will implement Basic Crud functionalities to be extended by 3rd party modules.
 
 <!-- In the abstract, explain in a brief paragraph what problem(s) this module solves. Be sure to include a good description of the use-cases where this module would be useful, and what value it offers to those who use it. -->
 
