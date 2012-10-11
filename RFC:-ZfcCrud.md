@@ -17,7 +17,6 @@ ZfcCrud will implement Basic Crud functionalities to be extended by 3rd party mo
 <!-- In the abstract, explain in a brief paragraph what problem(s) this module solves. Be sure to include a good description of the use-cases where this module would be useful, and what value it offers to those who use it. -->
 
 ## Proposed Features
-This module will Support basic CRUD operations
 
 1. Provide Create/Update Operation 
     - Implement a Validation Layer for values
