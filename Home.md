@@ -17,6 +17,9 @@ To create a proposal for a new ZF-Commons module, copy and paste the [Sampe RFC 
 
 * **[RFC: ZfcLocale](https://github.com/ZF-Commons/RFC/wiki/RFC:-ZfcLocale)** - This RFC describes the ZfcLocale module which assists with locale selection.
 
+* **[RFC: ZfcCrud](https://github.com/ZF-Commons/RFC/wiki/RFC:-ZfcCrud)** - This RFC describes the ZfcCrud module which assists with CRUD operations.
+
+
 ## Accepted RFCs
 
 * **[RFC: ZfcAdmin](https://github.com/ZF-Commons/RFC/wiki/RFC:-ZfcAdmin)** - ZfcAdmin is a module for a basic admin interface. Modules can hook into ZfcAdmin to provide interfaces to manage those modules.
