@@ -35,7 +35,7 @@ ZfcCrud will implement Basic Crud functionalities to be extended by 3rd party mo
 There are no expected dependencies
 
 ## Existing / Similar Modules
-At the time of writing this RFC, i was not able to identify any CRUD module.
+https://github.com/SpiffyJr/SpiffyAdmin
 
 <!-- List any existing modules which have similar or related functionality to the proposed module. If possible, talk with the authors of the existing modules and see if you can get them to support unifying efforts under a single ZF-Commons module, should this RFC be accepted. If you have such support from other module authors, explain that here. -->
 
