@@ -19,6 +19,8 @@ To create a proposal for a new ZF-Commons module, copy and paste the [Sampe RFC 
 
 * **[RFC: ZfcCrud](https://github.com/ZF-Commons/RFC/wiki/RFC:-ZfcCrud)** - This RFC describes the ZfcCrud module which assists with CRUD operations.
 
+* **[RFC: ZfcRbac](https://github.com/ZF-Commons/RFC/wiki/RFC:-ZfcRbac)** - This RFC describes the ZfcRbac module which is a role-based access control module.
+
 
 ## Accepted RFCs
 
