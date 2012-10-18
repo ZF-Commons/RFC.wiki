@@ -27,6 +27,7 @@ ZfcRbac is an alternative to ZfcAcl based on using role-based access control.
 * dynamic assertions
 * an rbac service with helper methods
 * a view helper for checking permission
+* a controller plugin for checking permission
 
 ## Expected Dependencies
 
