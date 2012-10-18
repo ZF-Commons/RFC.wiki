@@ -59,7 +59,7 @@ See [Zend\Permissions\RBAC RFC](http://framework.zend.com/wiki/display/ZFDEV2/RF
 
 * [Rob Allen](https://github.com/akrabat) - No Vote
 * [Ryan Mauger](https://github.com/Bittarman) - +1
-* [Ben Scholzen](https://github.com/DASPRiD) - No Vote
+* [Ben Scholzen](https://github.com/DASPRiD) - +1
 * [Evan Coury](https://github.com/EvanDotPro) - +1
 * [Kyle Spraggs](https://github.com/SpiffyJr) - +1
 * [Artur Bodera](https://github.com/Thinkscape) - No Vote
