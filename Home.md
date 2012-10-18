@@ -19,9 +19,6 @@ To create a proposal for a new ZF-Commons module, copy and paste the [Sampe RFC 
 
 * **[RFC: ZfcCrud](https://github.com/ZF-Commons/RFC/wiki/RFC:-ZfcCrud)** - This RFC describes the ZfcCrud module which assists with CRUD operations.
 
-* **[RFC: ZfcRbac](https://github.com/ZF-Commons/RFC/wiki/RFC:-ZfcRbac)** - [Voting] This RFC describes the ZfcRbac module which is a role-based access control module.
-
-
 ## Accepted RFCs
 
 * **[RFC: ZfcAdmin](https://github.com/ZF-Commons/RFC/wiki/RFC:-ZfcAdmin)** - ZfcAdmin is a module for a basic admin interface. Modules can hook into ZfcAdmin to provide interfaces to manage those modules.
@@ -29,6 +26,8 @@ To create a proposal for a new ZF-Commons module, copy and paste the [Sampe RFC 
 * **[RFC: ZfcUser](https://github.com/ZF-Commons/RFC/wiki/RFC:-ZfcUser)** - The purpose of ZfcUser is to provide a flexible foundation for the common practice of user authentication / identification and registration.
 
 * **[RFC: ZfcTwig](https://github.com/ZF-Commons/RFC/wiki/RFC:-ZfcTwig)** - ZfcTwig is a module that integrates the Twig templating engine with Zend Framework 2.
+
+* **[RFC: ZfcRbac](https://github.com/ZF-Commons/RFC/wiki/RFC:-ZfcRbac)** - [Voting] This RFC describes the ZfcRbac module which is a role-based access control module.
 
 The following modules were accepted via unanimous vote prior to the requirement for a formal RFC: ZfcUser, ZfcUserDoctrineORM, ZfcUserDoctrineMongoODM, ZfcAcl, ZfcBase, ZfcTwig, ZfcFacebook, ZfcBlog.
 
