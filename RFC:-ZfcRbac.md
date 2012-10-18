@@ -58,7 +58,7 @@ See [Zend\Permissions\RBAC RFC](http://framework.zend.com/wiki/display/ZFDEV2/RF
 ## Votes - Voting has not yet begun
 
 * [Rob Allen](https://github.com/akrabat) - No Vote
-* [Ryan Mauger](https://github.com/Bittarman) - No Vote
+* [Ryan Mauger](https://github.com/Bittarman) - +1
 * [Ben Scholzen](https://github.com/DASPRiD) - No Vote
 * [Evan Coury](https://github.com/EvanDotPro) - No Vote
 * [Kyle Spraggs](https://github.com/SpiffyJr) - +1
