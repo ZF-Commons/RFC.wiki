@@ -27,7 +27,7 @@ To create a proposal for a new ZF-Commons module, copy and paste the [Sampe RFC 
 
 * **[RFC: ZfcTwig](https://github.com/ZF-Commons/RFC/wiki/RFC:-ZfcTwig)** - ZfcTwig is a module that integrates the Twig templating engine with Zend Framework 2.
 
-* **[RFC: ZfcRbac](https://github.com/ZF-Commons/RFC/wiki/RFC:-ZfcRbac)** - [Voting] This RFC describes the ZfcRbac module which is a role-based access control module.
+* **[RFC: ZfcRbac](https://github.com/ZF-Commons/RFC/wiki/RFC:-ZfcRbac)** - This RFC describes the ZfcRbac module which is a role-based access control module.
 
 The following modules were accepted via unanimous vote prior to the requirement for a formal RFC: ZfcUser, ZfcUserDoctrineORM, ZfcUserDoctrineMongoODM, ZfcAcl, ZfcBase, ZfcTwig, ZfcFacebook, ZfcBlog.
 
