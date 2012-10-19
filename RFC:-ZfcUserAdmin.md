@@ -30,7 +30,7 @@ This module should help with the administration of users.
 
 ### Soft Dependencies
 
-None
+* ZfcAdmin
 
 ## Existing / Similar Modules
 
