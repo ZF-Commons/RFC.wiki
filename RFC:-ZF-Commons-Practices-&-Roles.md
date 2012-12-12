@@ -56,7 +56,7 @@ If we verify a reported security vulnerability, our policy is:
 ## Votes - Voting in progress
 
 * [Rob Allen](https://github.com/akrabat) - No Vote
-* [Ryan Mauger](https://github.com/Bittarman) - No Vote
+* [Ryan Mauger](https://github.com/Bittarman) - +1
 * [Ben Scholzen](https://github.com/DASPRiD) - No Vote
 * [Evan Coury](https://github.com/EvanDotPro) - +1
 * [Kyle Spraggs](https://github.com/SpiffyJr) - +1
