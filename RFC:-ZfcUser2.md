@@ -15,17 +15,17 @@ RFC Author(s): [Gary Hockin](https://github.com/Spabby), [Kyle Spraggs](https://
 
 The is currently a problem with the existing ZfcUser module, despite its wide adoption rates (anecdotally), there is currently no-one in the core community (with the time) seem willing to contribute. The main reasons for this, it seems, is because of the existing architecture, the tight coupling with ``Zend\Db``, and the inability to make backward compatibility breaks. 
 
-This RFC outlines the idea to release a new version (probably 2.0) of ZfcUser rewritten entirely, so that the core architecture can be changed, and BC breaks introduced. 
+This RFC outlines the idea to release a new version (probably version 2.0) of ZfcUser rewritten entirely, so that the core architecture can be changed, and BC breaks introduced. 
 
 The existing ZfcUser module would continue to exist in an unmaintained state.
 
 ## Current ZfcUser
 
-It's proposed that the current ZfcUser (and it's dependencies) are "released" as a 1.0.0 tag with only existing pull requests that fix bugs merged. Existing pull requests that extend functionality are refused with the explanation that the project is being "mothballed", and inviting the contributors to apply the functionality to the new project. 
+It's proposed that the current ZfcUser (and it's dependencies) are "released" as a 1.0.0 tag with only existing pull requests that fix bugs merged. Existing pull requests that extend functionality are refused with the explanation that the project is being "mothballed", and inviting the contributors to apply the functionality to the new project. Existing users of ZfcUser will be encouraged to restrict their version to 1.0.* using Composer (or similar dependency managers).
 
 ## "ZfcUser2"
 
-The new module would be split into many more modules to allow any user to only install and maintain the code the actually need to re-use. The base module (ZfcUser2) should consist only of interfaces, services, and any required assets (chain adapter, hashing strategies, controller, etc).
+The new module would be split into many more modules to allow any user to only install and maintain the code the actually need to re-use. The base module (ZfcUser) should consist only of interfaces, services, and any required assets (chain adapter, hashing strategies, controller, etc).
 
 The base module should also only contain a *bare minimum* set of features and those features should be implemented with sane defaults. Any additional functionality will be provided by "extension modules". Once an extension module is added there is no option to "disable" the feature the module provides; installing/removing the extension module is synonymous to enabling/disabling a feature.
 
