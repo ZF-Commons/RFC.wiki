@@ -13,7 +13,7 @@ RFC Author(s): [Gary Hockin](https://github.com/Spabby), [Kyle Spraggs](https://
 
 ## Overview
 
-There is currently a problem with the existing ZfcUser module, despite its wide adoption rates (anecdotally), there is currently no-one in the core community (with the time) to manage contributions or contribute. The main reasons for this, it seems, is because of the existing architecture, the tight coupling with ``Zend\Db``, and the inability to make backward compatibility breaks. 
+ZfcUser it not being maintained despite its wide adoption rate because no core members have stepped up to take over maintenance. The primary reasons for this, it seems, is due to the existing architecture, lack of tests, the tight coupling with ``Zend\Db``, and the inability to make backwards compatible breaks. 
 
 This RFC outlines the idea to release a new version (probably version 2.0) of ZfcUser rewritten entirely, so that the core architecture can be changed, and BC breaks introduced. 
 
@@ -29,7 +29,7 @@ The new module would be split into many more modules to allow any user to only i
 
 The base module should also only contain a *bare minimum* set of features and those features should be implemented with sane defaults. Any additional functionality will be provided by "extension modules". Once an extension module is added there is no option to "disable" the feature the module provides; installing/removing the extension module is synonymous to enabling/disabling a feature.
 
-The base module will also have no data provider; data providers themselves will be supplied by extension modules; eg. ZfcUserZendDb, ZfcUserDoctrine, ZfcUserMyOrm.
+The base module will also have no data backend; data backends themselves will be supplied by extension modules; eg. ZfcUserZendDb, ZfcUserDoctrine, ZfcUserMyOrm.
 
 An example of the extension modules we imagine being supplied at launch are:
 * ZfcUserRememberMe: Provides persistence over multiple sessions via a cookie or similar.
