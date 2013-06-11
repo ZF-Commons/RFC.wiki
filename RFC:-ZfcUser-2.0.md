@@ -13,7 +13,7 @@ RFC Author(s): [Gary Hockin](https://github.com/Spabby), [Kyle Spraggs](https://
 
 ## Overview
 
-The is currently a problem with the existing ZfcUser module, despite its wide adoption rates (anecdotally), there is currently no-one in the core community (with the time) seem willing to contribute. The main reasons for this, it seems, is because of the existing architecture, the tight coupling with ``Zend\Db``, and the inability to make backward compatibility breaks. 
+There is currently a problem with the existing ZfcUser module, despite its wide adoption rates (anecdotally), there is currently no-one in the core community (with the time) seem willing to contribute. The main reasons for this, it seems, is because of the existing architecture, the tight coupling with ``Zend\Db``, and the inability to make backward compatibility breaks. 
 
 This RFC outlines the idea to release a new version (probably version 2.0) of ZfcUser rewritten entirely, so that the core architecture can be changed, and BC breaks introduced. 
 
