@@ -19,6 +19,8 @@ To create a proposal for a new ZF-Commons module, copy and paste the [Sampe RFC 
 
 * **[RFC: ZfcCrud](https://github.com/ZF-Commons/RFC/wiki/RFC:-ZfcCrud)** - This RFC describes the ZfcCrud module which assists with CRUD operations.
 
+* **[RFC: ZfcUser2.0](https://github.com/ZF-Commons/RFC/wiki/RFC:-ZfcUser-2.0)** - This RFC proposes a BC breaking second iteration of ZfcUser
+
 ## Accepted RFCs
 
 * **[RFC: ZfcAdmin](https://github.com/ZF-Commons/RFC/wiki/RFC:-ZfcAdmin)** - ZfcAdmin is a module for a basic admin interface. Modules can hook into ZfcAdmin to provide interfaces to manage those modules.
