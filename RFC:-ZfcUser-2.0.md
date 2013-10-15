@@ -13,7 +13,7 @@ RFC Author(s): [Gary Hockin](https://github.com/Spabby), [Kyle Spraggs](https://
 
 ## Overview
 
-ZfcUser it not being maintained despite its wide adoption rate because no core members have stepped up to take over maintenance. The primary reasons for this, it seems, is due to the existing architecture, lack of tests, the tight coupling with ``Zend\Db``, and the inability to make backwards compatible breaks. 
+ZfcUser is not being maintained despite its wide adoption rate because no core members have stepped up to take over maintenance. The primary reasons for this, it seems, is due to the existing architecture, lack of tests, the tight coupling with ``Zend\Db``, and the inability to make backwards compatible breaks. 
 
 This RFC outlines the idea to release a new version (probably version 2.0) of ZfcUser rewritten entirely, so that the core architecture can be changed, and BC breaks introduced. 
 
@@ -25,7 +25,7 @@ It's proposed that the current ZfcUser (and it's dependencies) are "released" as
 
 ## "ZfcUser2"
 
-The new module would be split into many more modules to allow any user to only install and maintain the code the actually need to re-use. The base module (ZfcUser) should consist only of interfaces, services, and any required assets (chain adapter, hashing strategies, controller, etc).
+The new module would be split into many more modules to allow any user to only install and maintain the code they actually need to re-use. The base module (ZfcUser) should consist only of interfaces, services, and any required assets (chain adapter, hashing strategies, controller, etc).
 
 The base module should also only contain a *bare minimum* set of features and those features should be implemented with sane defaults. Any additional functionality will be provided by "extension modules". Once an extension module is added there is no option to "disable" the feature the module provides; installing/removing the extension module is synonymous to enabling/disabling a feature.
 
