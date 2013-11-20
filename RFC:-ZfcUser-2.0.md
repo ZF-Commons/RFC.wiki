@@ -39,3 +39,7 @@ An example of the extension modules we imagine being supplied at launch are:
 ### Comments Exceptionally Welcome
 
 ### FIN
+
+### Comments Section:
+
+**ScraperDave**: With the appearance that ZfcUser 2.0 would almost be a complete re-write that may take quite a while to completed. Along with the fact that fixes for 1.x that have been made and have been ignored as if RFC ZfcUser 2.0 has already been approved. Perhaps a new repository for ZfcUser 2.0 be made. This would allow for the continuing fixes and/or minor enhancements the community has already made to version 1.0 be allowed. This would allow for those willing and able to work on ZfcUser 2.0 to do so without the intermixed 1.0 Pull Requests.
