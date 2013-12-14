@@ -1,4 +1,4 @@
-### RFC Status: Work-in-Progress
+### RFC Status: Open for Comments
 
 <!--
 RFC Statuses:
@@ -44,8 +44,47 @@ None
 
 ## Example(s)
 
-<!-- If possible, provide code samples which illustrate end-user usage of the proposed module. -->
+Use case #1 -- Id Hydrator strategy
+```php
+Namespace ZfcMongo;
 
+use Zend\Stdlib\Hydrator\Strategy\StrategyInterface;
+
+class MongoIdStrategy implements StrategyInterface
+{
+    protected $extractAsString = true;
+
+    public function __construct($extractAsString = true)
+    {
+        $this->extractAsString = $extractAsString;
+    }
+
+    public function hydrate($value)
+    {
+        return new \MongoId($value);
+    }
+
+    public function extract($value)
+    {
+        return $this->extractAsString ? (string) $value : $value;
+    }
+}
+```
+
+Use case #2 -- No Record Exists
+```php
+$userId = new \MongoId();
+$validator = new ZfcMongo\Validator\NoRecordExists(
+    array(
+        'collection' => 'users',
+        'field' => 'email',
+        'exclude' => array(
+            'field' => '_id',
+            'value' => $userId
+        )
+    )
+);
+```
 ## Votes
 
 * [Rob Allen](https://github.com/akrabat) - No Vote
@@ -63,4 +102,4 @@ None
 2. Fill in the issue number in the link below (replace the # with the issue number)
 -->
 
-[Click here](https://github.com/ZF-Commons/RFC/issues/#) to view comments and discussion for this RFC.
+[Click here](https://github.com/ZF-Commons/RFC/issues/10) to view comments and discussion for this RFC.
