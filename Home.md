@@ -6,7 +6,8 @@ To create a proposal for a new ZF-Commons module, copy and paste the [Sampe RFC 
 
 
 ## Pending RFCs
-
+* **[RFC: ZfcMongo](https://github.com/ZF-Commons/RFC/wiki/RFC:-ZfcMongo)** - This is a proposal for a Mongo Module to help ease working with MongoDB.  The module Includes: type filters, hydrator strategies, paginator adapters, and validators.
+ 
 * **[RFC: ZfcMail](https://github.com/ZF-Commons/RFC/wiki/RFC:-ZfcMail)** - ZfcMail would be a module for handling all of the common activities surrounding sending e-mail from applications. This would mainly include email templates and transport adapters.
 
 * **[RFC: ZfcAcl](https://github.com/ZF-Commons/RFC/wiki/RFC:-ZfcAcl)** - [Voting] This is a proposal for an audit of the current ZfcAcl module, as well as other existing ZF2 ACL modules, and an evaluation of what we should do with ZfcAcl to help make it a more successful module (refactor, replace with another existing module, etc).
