@@ -16,10 +16,6 @@ To create a proposal for a new ZF-Commons module, copy and paste the [Sampe RFC 
 
 * **[RFC: ZfcUserAdmin](https://github.com/ZF-Commons/RFC/wiki/RFC:-ZfcUserAdmin)** - This is a proposal for an administration module for ZfcUser
 
-* **[RFC: ZfcLocale](https://github.com/ZF-Commons/RFC/wiki/RFC:-ZfcLocale)** - This RFC describes the ZfcLocale module which assists with locale selection.
-
-* **[RFC: ZfcCrud](https://github.com/ZF-Commons/RFC/wiki/RFC:-ZfcCrud)** - This RFC describes the ZfcCrud module which assists with CRUD operations.
-
 * **[RFC: ZfcUser2.0](https://github.com/ZF-Commons/RFC/wiki/RFC:-ZfcUser-2.0)** - This RFC proposes a BC breaking second iteration of ZfcUser
 
 * **[RFC: ZfcRbacUserDoctrineOrm](https://github.com/ZF-Commons/RFC/wiki/RFC:-ZfcRbacUserDoctrineOrm)** [open for comments] this RFC describes a module to join 2 common modules
