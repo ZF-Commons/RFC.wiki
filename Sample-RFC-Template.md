@@ -2,14 +2,14 @@
 
 <!--
 RFC Statuses:
-* Work-in-Progress - RFC is still being worked on by the RFC Author
+* WIP - RFC is still being worked on by the RFC Author
 * Open for Comments
 * Voting
 * Accepted
 * Declined
 -->
 
-RFC Author(s): [Your Name](https://github.com/YourGithubProfile)
+RFC Author(s): [Ross Carnegie](https://github.com/rosscarnegie)
 
 ## Abstract
 
@@ -39,19 +39,20 @@ RFC Author(s): [Your Name](https://github.com/YourGithubProfile)
 
 ## Votes
 
-* [Rob Allen](https://github.com/akrabat) - No Vote
-* [Ryan Mauger](https://github.com/Bittarman) - No Vote
-* [Ben Scholzen](https://github.com/DASPRiD) - No Vote
-* [Evan Coury](https://github.com/EvanDotPro) - No Vote
-* [Kyle Spraggs](https://github.com/SpiffyJr) - No Vote
-* [Artur Bodera](https://github.com/Thinkscape) - No Vote
-* [Matthew Weier O'Phinney](https://github.com/weierophinney) - No Vote
+* [Andrew Rentschler](https://github.com/AndrewRentschler) - No Vote
+* [Drew Morris ](https://github.com/drewry) - No Vote
+* [Jared Trotter](https://github.com/jtrotter) - No Vote
+* [Joe Girton](https://github.com/joegirton) - No Vote
+* [Luis Valles](https://github.com/lv291) - No Vote
+* [Ross Carnegie](https://github.com/rosscarnegie) - No Vote
+* [Russell](https://github.com/russell-ingram) - No Vote
+* [Taylor Trotter](https://github.com/jtrotter) - No Vote
 
 ## Comments
 
 <!-- 
-1. Create an issue for this RFC: https://github.com/ZF-Commons/RFC/issues/new - The title of the issue should match the title of the RFC.
+1. Create an issue for this RFC: https://github.com/teamflow/graphflow/issues - The title of the issue should match the title of the RFC.
 2. Fill in the issue number in the link below (replace the # with the issue number)
 -->
 
-[Click here](https://github.com/ZF-Commons/RFC/issues/#) to view comments and discussion for this RFC.
+[Click here](https://github.com/medflowcare/medflow/issues/999) to view comments and discussion for this RFC.
